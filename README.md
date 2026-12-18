@@ -11,6 +11,8 @@
 
 Este projeto disponibiliza um notebook desenvolvido em Python para instalar e executar modelos de inteligência artificial no formato GGUF utilizando os recursos de GPU do Google Colab, permitindo acessar esses modelos remotamente pelo LM Studio Desktop através do LM Link.
 
+▶️ **[Clique aqui para assistir ao vídeo completo no Google Drive Assiste em Full Hd (1080P)](https://drive.google.com/file/d/1F_gMXWVkiykM-L_cPY2tywDkPNU7-jxf/view?usp=drive_link)**
+
 A proposta é utilizar o poder computacional disponibilizado pelo Google Colab para executar modelos de linguagem que podem exigir mais recursos de hardware do que os disponíveis em um computador pessoal.
 
 Com esse procedimento, o modelo é baixado do Hugging Face, instalado no ambiente remoto do Google Colab e executado utilizando a GPU disponibilizada pela sessão. O LM Studio Desktop, instalado no computador do usuário, funciona como interface para acessar o dispositivo remoto e utilizar o modelo.
