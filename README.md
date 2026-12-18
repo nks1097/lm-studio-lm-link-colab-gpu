@@ -1,6 +1,7 @@
 # LM Studio + LM Link + Google Colab GPU
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nks1097/lm-studio-lm-link-colab-gpu/blob/main/LM_Studio_LM_Link_Colab_GPU.ipynb)
+[![Download .ipynb](https://img.shields.io/badge/Download-.ipynb-2ea44f.svg)](https://github.com/nks1097/lm-studio-lm-link-colab-gpu/releases/download/v1.0.0/LM_Studio_LM_Link_Colab_GPU.ipynb)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![LM Studio](https://img.shields.io/badge/LM_Studio-llmster_%2B_lms_CLI-6B4FBB.svg)](https://lmstudio.ai/)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-GGUF_Models-FFD21E.svg?logo=huggingface&logoColor=black)](https://huggingface.co/)
@@ -16,7 +17,12 @@ Com esse procedimento, o modelo é baixado do Hugging Face, instalado no ambient
 
 O notebook foi desenvolvido para ser genérico e reutilizável. Cada usuário pode escolher seu próprio repositório do Hugging Face, selecionar a quantização desejada, baixar modelos GGUF, configurar o contexto e gerenciar os modelos instalados sem precisar modificar manualmente os identificadores internos da CLI do LM Studio.
 
-> **Acesso rápido:** clique no botão **Open In Colab** acima ou abra diretamente [`LM_Studio_LM_Link_Colab_GPU.ipynb`](LM_Studio_LM_Link_Colab_GPU.ipynb).
+[![Download Notebook (.ipynb)](https://img.shields.io/badge/Download_Notebook-.ipynb-2ea44f?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/nks1097/lm-studio-lm-link-colab-gpu/releases/download/v1.0.0/LM_Studio_LM_Link_Colab_GPU.ipynb)
+
+> **Acesso rápido:**
+> - **Baixar direto (.ipynb):** [Clique aqui para baixar `LM_Studio_LM_Link_Colab_GPU.ipynb`](https://github.com/nks1097/lm-studio-lm-link-colab-gpu/releases/download/v1.0.0/LM_Studio_LM_Link_Colab_GPU.ipynb)
+> - **Abrir no Google Colab:** [Abrir diretamente no Colab](https://colab.research.google.com/github/nks1097/lm-studio-lm-link-colab-gpu/blob/main/LM_Studio_LM_Link_Colab_GPU.ipynb)
+> - **Visualizar código no GitHub:** [`LM_Studio_LM_Link_Colab_GPU.ipynb`](LM_Studio_LM_Link_Colab_GPU.ipynb)
 
 ---
 
